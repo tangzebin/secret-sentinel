@@ -1,0 +1,50 @@
+{
+  "name": "secret-sentinel",
+  "version": "0.1.0",
+  "description": "Dependency-light TypeScript CLI and SDK for scanning local text files for secrets.",
+  "type": "module",
+  "bin": {
+    "secret-sentinel": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "cli": "node dist/cli.js"
+  },
+  "keywords": [
+    "cli",
+    "security",
+    "secrets",
+    "sarif",
+    "supply-chain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "typescript": "^5.8.3",
+    "vitest": "^4.1.8"
+  }
+}
